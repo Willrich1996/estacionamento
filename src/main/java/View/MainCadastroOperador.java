@@ -14,7 +14,7 @@ public class MainCadastroOperador {
                 System.out.println("Para cadastrar um novo operador digite os campos a seguir!!");
                 System.out.println("Nome do operador: ");
                 String tempNomeOp = scan.nextLine();
-                System.out.println("Numero do CPF: ");
+                System.out.println("Numero do CPF: teste");
                 Long tempCpf = scan.nextLong();
                 scan.nextLine();
                 String tempSenha = "";
